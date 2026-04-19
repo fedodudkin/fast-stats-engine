@@ -1,0 +1,76 @@
+# Git
+.git
+.gitignore
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Environment variables (NEVER include in Docker image)
+.env
+.env.local
+.env.*.local
+
+# Distribution / build
+dist/
+build/
+*.egg-info/
+
+# Mojo
+.mojo_cache/
+*.temp
+*.mojocache
+
+# Pixi
+.pixi/
+pixi.lock
+
+# Data files (will be mounted as volumes)
+/data/*
+!/data/.gitkeep
+data/uploads/*
+data/*.db
+data/*.sqlite
+data/*.sqlite3
+
+# Database files (global)
+*.db
+*.sqlite
+*.sqlite3
+
+# Compiled Mojo binary (will be built in container)
+backend/core/stats_core
+stats_core
+*.mojoexe
+
+# Logs
+*.log
+logs/
+log/
+
+# IDE
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Project specific
+terminals/
+agent-transcripts/
+Makefile
+docker-compose.yml
+docker-compose.*.yml
+README.md
+LICENSE
